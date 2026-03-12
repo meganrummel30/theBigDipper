@@ -1,0 +1,200 @@
+html, body {
+  height: 100%;
+  width: 100%;
+}
+nav {
+  background-color: rgb(191, 239, 239);
+  z-index: 1;
+  width: 100%;
+  height: 80px; 
+  position: fixed;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  top: 0;
+  margin-left: 380px;  
+}
+li {
+  float: left;
+}
+li a {
+  display: block;
+  color: rgb(55,7,3);
+  text-align: center;
+  padding: 20px 30px;
+  text-decoration: none;
+  font-size: 30px;
+  font-family: 'Abril Fatface', cursive;
+}
+li a:hover {
+  background-color: #FFF;
+}
+section#logo {
+  background-color: #FFF;
+}
+section#logo img { 
+  width: auto; 
+  height: 750px; 
+  margin-top: 120px;
+  padding-bottom: 20px;
+  animation: rollIn;
+  animation-duration: 2s;
+}
+
+section#home{
+  background-color: #FFF;
+  min-height: 600px;
+  display: flex; 
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+}
+section#home h2, p {
+  text-align: center; 
+  color: rgb(55,7,3);
+}
+section#home img{
+  width: auto; 
+  height: 100px;
+}
+section#home h2 {
+  font-size: 60px; 
+  margin: 10px;
+  font-family: 'Abril Fatface', cursive;
+}
+section#home p {
+  font-size: 1.2em; 
+  font-family: 'Lato', sans-serif;
+  padding-left: 320px; 
+  padding-right: 320px;
+}
+
+section#softserve {
+  background-color: rgb(223,197,224);
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+}
+section#softserve h2 {
+  font-size: 60px; 
+  text-align: center; 
+  font-family: 'Abril Fatface', cursive;
+  color: rgb(55,7,3);
+}
+section#softserve section#photo1 img{
+  display: flex;
+  height: 350px; 
+  float: left;
+  padding-left: 150px;
+}
+section#softserve section#text1 p {
+  font-size: 1.2em;
+  width: 40%;
+  height: auto;
+  float: right;
+  padding-bottom: 10px;
+  padding-right: 150px;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+}
+section#softserve section#text1 ul{
+  width: 45%;
+  margin-right: 120px;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+}
+section#softserve section#text1 ul li{
+  font-size: 1.2em;
+  width: 45%;
+  float: right;
+  margin-right: 120px;
+  list-style-type: circle;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+}
+section#specialties {
+  background-color: rgb(210,168,144);
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+}
+section#specialties h2 {
+  font-size: 60px; 
+  text-align: center; 
+  font-family: 'Abril Fatface', cursive;
+  color: rgb(55,7,3);
+}
+section#specialties section#text2 p {
+  font-size: 1.2em;
+  width: 45%;
+  height: auto;
+  float: left;
+  padding-bottom: 10px;
+  padding-left: 180px;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+}
+section#specialties section#text2 ul{
+  width: 45%;
+  float: left;
+  margin-left: 180px;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+  font-size: 1.2em;
+}
+section#specialties section#text2 ul li{
+  float: left;
+  width: 45%;
+  margin-left: 120px;
+  list-style-type: circle;
+  color: rgb(55,7,3);
+  font-family: 'Lato', sans-serif;
+}
+section#specialties section#photo2 img{
+  width: auto;
+  height: 350px; 
+  padding-left: 150px;
+  font-family: 'Lato', sans-serif;
+}
+section#contact{
+  background-color: #FFF;
+  min-height: 600px;
+  display: flex; 
+  flex-direction: column;
+  align-items: center; 
+  justify-content: center; 
+}
+section#contact h2, p {
+  text-align: center; 
+  color: rgb(55,7,3);
+}
+section#contact img {
+  width: auto; 
+  height: 100px;
+}
+section#contact h2 {
+  font-size: 60px; 
+  margin: 10px;
+  font-family: 'Abril Fatface', cursive;
+}
+section#contact p {
+  font-size: 1.2em; 
+  font-family: 'Lato', sans-serif;
+  padding-left: 320px; 
+  padding-right: 320px;
+}
+footer {
+  background-color: rgb(191, 239, 239);
+  width: 100%;
+  height: 40px; 
+  font-family: 'Abril Fatface', cursive;
+  text-align: center;
+  padding-top: 20px; 
+}
